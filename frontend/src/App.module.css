@@ -1,0 +1,37 @@
+.main {
+  display: flex;
+  justify-content: center;
+}
+.form_container {
+  width: 25rem;
+  border: 1px solid black;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1rem;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(231, 229, 229);
+}
+.form_container > div > div > input,
+.form_container > div > div > textarea {
+  width: 15rem;
+  padding: 0.5rem;
+  border: 0.2rem groove gray;
+  border-radius: 0.5rem;
+}
+.submit_btn {
+  width: 100%;
+  border: 1px solid black;
+  border-radius: 0.5rem;
+  padding: 0.3rem;
+  font-weight: bolder;
+  background-color: rgb(165, 163, 163);
+
+  font-size: 1rem;
+}
+.copyright_notice {
+  text-align: center;
+  font-size: 13px;
+  margin-top: 10px;
+}
